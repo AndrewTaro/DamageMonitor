@@ -55,11 +55,17 @@
           "default": true
         },
         {
+          "kind": "divider"
+        },
+        {
           "kind": "setting",
           "control": "toggle",
           "key": "damageMonitor.hideOthers",
           "label": "IDS_TT_DISABLE_NONPLAYER_DAMAGES",
           "default": false
+        },
+        {
+          "kind": "divider"
         },
         {
           "kind": "setting",
